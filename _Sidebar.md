@@ -1,2 +1,19 @@
-<a href="https://github.com/2024-KDT-JNA/Pentoryall/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99">Home</a>
-<a href="https://github.com/2024-KDT-JNA/Pentoryall/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99">깃허브 협업 규칙</a>
+## ✒️Pentoryall
+
+---
+### ✨ 프로젝트 소개
+<details>
+<summary></summary>
+</details>
+
+### 🗂 개발 문서
+- 기능 정의서
+- DB 모델링
+
+### 💾 개발 설정
+- SQL
+- application.yml
+
+
+### 📜 협업 가이드
+- [커밋 가이드](https://github.com/2024-KDT-JNA/Pentoryall/wiki/%EC%BB%A4%EB%B0%8B-%EA%B0%80%EC%9D%B4%EB%93%9C)
