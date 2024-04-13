@@ -1,1 +1,2 @@
-Github 커밋 규칙
+<a href="https://github.com/2024-KDT-JNA/Pentoryall/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99">Home</a>
+<a href="https://github.com/2024-KDT-JNA/Pentoryall/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99">깃허브 협업 규칙</a>
