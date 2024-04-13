@@ -2,9 +2,7 @@
 
 ---
 ### ✨ 프로젝트 소개
-<details>
-<summary></summary>
-</details>
+
 
 ### 🗂 개발 문서
 - 기능 정의서
