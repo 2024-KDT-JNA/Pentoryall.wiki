@@ -1,4 +1,4 @@
-## [✒️Pentoryall](https://github.com/2024-KDT-JNA/Pentoryall/wiki/Home)
+ [✒️Pentoryall](https://github.com/2024-KDT-JNA/Pentoryall/wiki/Home)
 
 ### ✨ 프로젝트 소개
 
