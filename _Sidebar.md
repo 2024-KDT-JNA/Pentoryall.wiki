@@ -4,7 +4,7 @@
 
 ### 🗂 개발 문서
 - 기능 정의서
-- DB 모델링
+- [DB 모델링](https://github.com/2024-KDT-JNA/Pentoryall/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 
 ### 💾 개발 설정
 - SQL
