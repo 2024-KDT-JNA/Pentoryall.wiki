@@ -1,6 +1,6 @@
-## ✒️Pentoryall
+## [✒️Pentoryall](https://github.com/2024-KDT-JNA/Pentoryall/wiki/Home)
 
-### [✨ 프로젝트 소개](https://github.com/2024-KDT-JNA/Pentoryall/wiki/Home)
+### ✨ 프로젝트 소개
 
 ### 🗂 개발 문서
 - 기능 정의서
