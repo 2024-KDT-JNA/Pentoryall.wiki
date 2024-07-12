@@ -8,7 +8,7 @@
 
 ### 💾 설정
 - SQL
-- application.yml
+- [application.yml](https://github.com/2024-KDT-JNA/Pentoryall/wiki/application.yml)
 
 ### 📜 가이드
 - [커밋 가이드](https://github.com/2024-KDT-JNA/Pentoryall/wiki/%EC%BB%A4%EB%B0%8B-%EA%B0%80%EC%9D%B4%EB%93%9C)
